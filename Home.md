@@ -1,1 +1,1 @@
-Welcome to the vps2arch wiki!
+Moved to: https://gitlab.com/drizzt/vps2arch/-/wikis/home
